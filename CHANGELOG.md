@@ -1,5 +1,10 @@
 # @interop/vc ChangeLog
 
+## 11.1.3 - TBD
+
+### Changed
+- Update to latest interop deps, di core 8.16.0.
+
 ## 11.1.2 - 2026-10-12
 
 ### Changed
